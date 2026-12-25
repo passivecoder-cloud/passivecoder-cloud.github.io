@@ -28,17 +28,33 @@
     .icon::before { content:attr(data-i); }
     .icon img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
     .btn { align-self:stretch; background:linear-gradient(90deg,#4f7cff,#8b5cf6); font-weight:600; }
+    body { background:#090d16; }
+    nav { border-bottom:1px solid #1c2332; position:sticky; top:0; background:#090d16; z-index:2; }
+    .bar { max-width:1380px; margin:auto; padding:18px 20px; display:flex; justify-content:space-between; align-items:center; }
+    .brand { display:flex; align-items:center; gap:16px; color:#fff; font-size:1.4rem; font-weight:800; text-decoration:none; }
+    .mark { width:42px; height:42px; border:2px solid #14b8a6; border-radius:13px; display:grid; place-items:center; color:#10d9a0; box-shadow:0 6px 20px #10d9a033; }
+    .mark svg { width:21px; height:21px; }
+    .play { display:flex; align-items:center; gap:8px; background:#00d492; color:#06130f; font-weight:700; font-size:.95rem; padding:5px 16px; border-radius:14px; text-decoration:none; }
+    .play svg, .pill svg { width:17px; height:17px; }
+    header { max-width:1000px; padding:80px 20px 56px; }
+    .pill { display:inline-flex; align-items:center; gap:10px; margin:0 0 28px; padding:4px 16px; border:1px solid #10d9a040; border-radius:999px; background:#10d9a012; color:#34d399; font-weight:600; font-size:.95rem; }
+    h1 { font-size:clamp(2.1rem,5vw,3.7rem); line-height:1.3; font-weight:900; letter-spacing:-.02em; max-width:960px; margin:auto; background:none; color:#fff; text-wrap:balance; }
+    a { color:#34d399; }
+    article:hover { border-color:#10d9a0; }
+    .icon { box-shadow:0 10px 30px #00000066; }
+    .btn { background:#00d492; color:#06130f; font-weight:700; }
   </style>
 </head>
 <body>
+  <nav>
+    <div class="bar">
+      <a class="brand" href="./"><span class="mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3l1.9 5.6a2 2 0 0 0 1.3 1.3L20 12l-5.8 2.1a2 2 0 0 0-1.3 1.3L11 21l-1.9-5.6a2 2 0 0 0-1.3-1.3L2 12l5.8-2.1a2 2 0 0 0 1.3-1.3z"/><path d="M20 3v4M22 5h-4"/><circle cx="4" cy="20" r="2"/></svg></span>Brainstormr</a>
+      <a class="play" href="https://play.google.com/store/apps/developer?id=Brainstormr">Google Play <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+    </div>
+  </nav>
   <header>
-    <svg class="logo" viewBox="0 0 64 64" role="img" aria-label="Brainstormr logo">
-      <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#4f7cff"/><stop offset="1" stop-color="#a455e8"/></linearGradient></defs>
-      <rect width="64" height="64" rx="16" fill="url(#g)"/>
-      <path d="M36 8 18 36h12l-4 20 20-30H33z" fill="#fff"/>
-    </svg>
-    <h1>Brainstormr</h1>
-    <p>Smart finance apps and fun puzzle games for Android.</p>
+    <p class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3l1.9 5.6a2 2 0 0 0 1.3 1.3L20 12l-5.8 2.1a2 2 0 0 0-1.3 1.3L11 21l-1.9-5.6a2 2 0 0 0-1.3-1.3L2 12l5.8-2.1a2 2 0 0 0 1.3-1.3z"/><path d="M20 3v4M22 5h-4"/><circle cx="4" cy="20" r="2"/></svg> Brainstormr Apps &amp; Games</p>
+    <h1>Smart mobile apps &amp; games for every day use.</h1>
   </header>
   <main>
     <article>
